@@ -61,7 +61,23 @@ The main objective is to transform raw data into meaningful insights that can su
 - Country comparisons must consider demographic and public health contexts.
 - The findings describe the available data and do not, by themselves, establish causal relationships.
 
-## 8. Author
+## 8. Recommendations
+
+Based on the analysis, the following actions are recommended:
+
+### 1. Strengthen vaccination coverage in underperforming countries
+
+With 36 countries below the 80% DTC3 coverage target in 2023, public health authorities should prioritize countries with the largest coverage gaps. Recommended actions include strengthening routine immunization services, improving access to vaccination, and monitoring progress regularly.
+
+### 2. Improve epidemiological surveillance and outbreak management
+
+The analysis identifies 149 outbreaks that are not yet closed. Health authorities should strengthen outbreak monitoring, improve the timeliness of case reporting, and ensure systematic follow-up until outbreaks are officially resolved.
+
+### 3. Improve data quality and evidence-based decision-making
+
+Health information systems should strengthen data completeness, population-based comparisons, and reporting consistency. Missing values should remain distinct from zero values, and country comparisons should use appropriate population-adjusted indicators rather than relying exclusively on absolute figures.
+
+## 9. Author
 
 **Marcel TSHIPEPELE**  
 Junior Data Analyst | Data Management | Reporting  

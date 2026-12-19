@@ -21,18 +21,17 @@ The main objective is to transform raw data into meaningful insights that can su
 - **DAX:** Development of analytical measures and dynamic indicators.
 
 ## 4. Dashboard Preview
-
 ### Overall Health Overview
 
-![Health Overview](images/overview.png)
+![Health Overview](images/overview.PNG)
 
 ### DTP3 Vaccination Coverage Analysis
 
-![DTP3 Vaccination](images/dtc3_vaccination.png)
+![DTP3 Vaccination](images/dtc3_vaccination.PNG)
 
 ### Health Indicators Analysis
 
-![Health Indicators](images/health_indicators.png)
+![Health Indicators](images/health_indicators.PNG)
 
 ## 5. Project Files
 

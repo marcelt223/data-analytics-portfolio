@@ -1,55 +1,69 @@
-# Health Data Analysis – PostgreSQL & Power BI
+# Health Data Analysis – Africa
 
-## Project Overview
+## 1. Project Overview
 
-This project focuses on the analysis and visualization of health indicators across countries using structured health datasets.
+This project focuses on analyzing health data from multiple countries to assess key public health indicators, compare national health situations, and identify areas requiring particular attention.
 
-The objective is to transform raw health data into meaningful indicators that can support monitoring, 
-comparison and evidence-based decision-making.
+The main objective is to transform raw data into meaningful insights that can support evidence-based public health decision-making.
 
-## Objectives
+## 2. Project Objectives
 
-- Analyze health indicators across countries.
-- Monitor vaccination coverage and mortality indicators.
-- Examine differences between countries.
-- Identify data gaps and inconsistencies.
-- Present findings through interactive dashboards.
+- Assess key public health indicators.
+- Compare health outcomes across countries.
+- Examine DTP3 vaccination coverage.
+- Analyze mortality, disease incidence, and access to healthcare indicators.
+- Develop data-driven recommendations based on the findings.
 
-## Tools & Technologies
+## 3. Tools and Technologies
 
-- PostgreSQL
-- SQL
-- Power BI
-- DAX
+- **PostgreSQL / SQL:** Data preparation, transformation, and structuring.
+- **Power BI:** Data modeling, visualization, and analysis.
+- **DAX:** Development of analytical measures and dynamic indicators.
 
-## Key Indicators
+## 4. Dashboard Preview
 
-- Life expectancy
-- Infant mortality
-- Maternal mortality
-- DTP3 vaccination coverage
-- Measles vaccination coverage
-- Malaria incidence
-- Tuberculosis incidence
-- Health expenditure per capita
-- Access to basic drinking water
+### Overall Health Overview
 
-## Methodology
+![Health Overview](images/overview.png)
 
-1. Data preparation and structuring.
-2. SQL queries for data extraction and aggregation.
-3. Creation of analytical views.
-4. Development of indicators and KPIs.
-5. Dashboard design and interpretation of results.
+### DTP3 Vaccination Coverage Analysis
 
-## Expected Deliverables
+![DTP3 Vaccination](images/dtc3_vaccination.png)
 
-- SQL scripts and analytical views.
-- Power BI dashboard.
-- Key findings and recommendations.
-- Documentation of data limitations.
+### Health Indicators Analysis
 
-## Limitations
+![Health Indicators](images/health_indicators.png)
 
-The analysis depends on the availability, completeness and reporting years of the source data. Comparisons between 
-countries should therefore consider differences in data coverage and reporting quality.
+## 5. Project Files
+
+### Power BI Dashboard
+
+[View the Power BI dashboard file (.pbix)](health-data-analysis-dashboard.pbix)
+
+### SQL Scripts
+
+- [Health Measurements View](sql/01_v_mesure_sante.sql)
+- [Disease Outbreaks View](sql/02_v_flambee.sql)
+- [Country-Level KPI View](sql/03_v_kpi_pays.sql)
+
+## 6. Methodology
+
+1. Data exploration and understanding.
+2. Data preparation and transformation using SQL.
+3. Creation of analytical views in PostgreSQL.
+4. Data modeling and analysis in Power BI.
+5. Development of indicators and visualizations.
+6. Interpretation of findings and formulation of recommendations.
+
+## 7. Project Limitations
+
+- Uneven data availability across countries and indicators.
+- Differences in the reference years of available measurements.
+- Country comparisons must consider demographic and public health contexts.
+- The findings describe the available data and do not, by themselves, establish causal relationships.
+
+## 8. Author
+
+**Marcel TSHIPEPELE**  
+Junior Data Analyst | Data Management | Reporting  
+Data Analyst Training – KADEA Academy (2026–April 2027)

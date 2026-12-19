@@ -37,7 +37,7 @@ The main objective is to transform raw data into meaningful insights that can su
 
 ### Power BI Dashboard
 
-[View the Power BI dashboard file (.pbix)](health-data-analysis-dashboard.pbix)
+[Download the Power BI Dashboard (.pbix)](health-data-analysis-dashboard.pbix)
 
 ### SQL Scripts
 

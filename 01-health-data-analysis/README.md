@@ -25,9 +25,9 @@ The main objective is to transform raw data into meaningful insights that can su
 
 ![Health Overview](images/overview.PNG)
 
-### DTP3 Vaccination Coverage Analysis
+### DTC3 Vaccination Coverage Analysis
 
-![DTP3 Vaccination](images/dtc3_vaccination.PNG)
+![DTC3 Vaccination](images/dtc3_vaccination.PNG)
 
 ### Health Indicators Analysis
 

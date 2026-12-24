@@ -1,0 +1,73 @@
+# Note de mission — ShopShop Retail Analysis
+
+**Auteur :** Marcel Tshipepele  
+**Outils :** PostgreSQL, Power BI Desktop  
+**Période analysée :** Janvier 2025 – Octobre 2026  
+**Secteur :** Commerce de détail — RDC
+
+## 1. Contexte
+
+ShopShop est une entreprise fictive de commerce de détail opérant dans plusieurs villes de la République démocratique du Congo.
+
+L'objectif de cette mission est de concevoir une solution décisionnelle permettant de suivre les performances commerciales, la rentabilité des produits et le comportement des clients.
+
+## 2. Objectifs de la mission
+
+- Analyser le chiffre d'affaires et la marge brute.
+- Suivre l'évolution mensuelle des ventes.
+- Identifier les catégories et produits les plus performants.
+- Comparer les performances commerciales par ville et par canal.
+- Analyser les commandes et suivre les clients.
+
+## 3. Environnement technique
+
+### PostgreSQL
+Création de cinq vues SQL :
+- `v_dim_calendrier`
+- `v_dim_client`
+- `v_dim_produit`
+- `v_fait_commandes`
+- `v_fait_ventes`
+
+### Power BI
+- Modélisation en étoile.
+- Création des relations entre dimensions et tables de faits.
+- Développement des mesures DAX.
+- Conception d'un tableau de bord de deux pages.
+
+## 4. Principales règles de gestion
+
+- Le chiffre d'affaires est calculé à partir des lignes de commande.
+- Seules les commandes livrées sont prises en compte dans les indicateurs de ventes.
+- Une remise NULL est considérée comme égale à zéro.
+- La marge brute correspond au chiffre d'affaires diminué du coût des ventes.
+- Les commandes sont conservées dans la vue de faits, quel que soit leur statut.
+
+## 5. Résultats clés
+
+| Indicateur | Résultat |
+|---|---:|
+| Chiffre d'affaires livré | 89 012,69 USD |
+| Coût des ventes | 59 290,00 USD |
+| Marge brute | 29 722,69 USD |
+| Taux de marge | 33,39 % |
+| Taux d'annulation | 10,96 % |
+| Panier moyen | 161,25 USD |
+| Quantités vendues | 1 964 |
+
+## 6. Principaux constats
+
+- La téléphonie et les accessoires représentent la première catégorie en chiffre d'affaires.
+- Kinshasa constitue le premier marché en volume de ventes.
+- Le canal Boutique contribue le plus au chiffre d'affaires.
+- La papeterie présente un taux de marge élevé, malgré une contribution limitée au chiffre d'affaires.
+
+## 7. Livrables
+
+- Dashboard Power BI (`shopshop_dashboard.pbix`).
+- Cinq scripts SQL documentés.
+- Présente note de mission.
+
+## 8. Conclusion
+
+Ce projet démontre la capacité à structurer des données commerciales avec PostgreSQL, à construire un modèle analytique et à produire un tableau de bord décisionnel avec Power BI.
